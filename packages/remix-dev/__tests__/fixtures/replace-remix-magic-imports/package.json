@@ -3,12 +3,12 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "run-s \"build:*\"",
-    "build:css": "npm run generate:css -- --minify",
-    "build:remix": "remix build",
+    "build": "node init && run-s \"build:*\"",
+    "build:css": "node init && npm run generate:css -- --minify",
+    "build:remix": "node init && remix build",
     "generate:css": "tailwindcss -o ./app/styles/tailwind.css",
     "postinstall": "remix setup node",
-    "start": "remix-serve build",
+    "start": "node init && remix-serve build",
     "typecheck": "tsc && tsc -p cypress"
   },
   "prettier": {},

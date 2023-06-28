@@ -3,12 +3,12 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "node ./node_modules/@remix-run/dev/dist/cli build",
-    "dev": "run-p \"dev:*\"",
-    "dev:remix": "cross-env NODE_ENV=development node ./node_modules/@remix-run/dev/dist/cli watch",
-    "dev:server": "cross-env NODE_ENV=development node --inspect --require ./node_modules/dotenv/config ./server.js",
+    "build": "node init && node ./node_modules/@remix-run/dev/dist/cli build",
+    "dev": "node init && run-p \"dev:*\"",
+    "dev:remix": "node init && cross-env NODE_ENV=development node ./node_modules/@remix-run/dev/dist/cli watch",
+    "dev:server": "node init && cross-env NODE_ENV=development node --inspect --require ./node_modules/dotenv/config ./server.js",
     "setup": "prisma generate && prisma migrate deploy && prisma db seed",
-    "start": "cross-env NODE_ENV=production node --inspect --require ./node_modules/dotenv/config ./server.js"
+    "start": "node init && cross-env NODE_ENV=production node --inspect --require ./node_modules/dotenv/config ./server.js"
   },
   "eslintIgnore": [
     "/node_modules",

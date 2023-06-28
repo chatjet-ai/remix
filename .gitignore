@@ -1,6 +1,5 @@
 .DS_Store
 
-/.env
 /build/
 /packages/*/dist/
 /packages/*/LICENSE.md
@@ -32,3 +31,4 @@ tsconfig.tsbuildinfo
 
 /NOTES.md
 /RELEASENOTES.md
+config.bat

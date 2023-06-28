@@ -2,10 +2,10 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "remix build",
+    "build": "node init && remix build",
     "deploy": "fly deploy --remote-only",
-    "dev": "remix dev",
-    "start": "remix-serve build",
+    "dev": "node init && remix dev",
+    "start": "node init && remix-serve build",
     "typecheck": "tsc"
   },
   "dependencies": {

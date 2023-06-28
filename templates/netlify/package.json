@@ -2,9 +2,9 @@
   "private": true,
   "sideEffects": false,
   "scripts": {
-    "build": "remix build",
-    "dev": "remix dev",
-    "start": "netlify serve",
+    "build": "node init && remix build",
+    "dev": "node init && remix dev",
+    "start": "node init && netlify serve",
     "typecheck": "tsc"
   },
   "dependencies": {
